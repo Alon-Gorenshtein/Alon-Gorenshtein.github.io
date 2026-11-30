@@ -7,6 +7,7 @@ for(const path of paths) test(`Hebrew ${path || 'home'} has language and recipro
  const [en,he,sitemap]=await Promise.all([readFile(new URL(`../github-pages/${path}index.html`,import.meta.url),'utf8'),readFile(new URL(`../github-pages/he/${path}index.html`,import.meta.url),'utf8'),readFile(new URL('../github-pages/sitemap.xml',import.meta.url),'utf8')]);
  assert.match(he,/<html lang="he" dir="rtl"/);
  assert.ok(he.includes('אלון גורנשטיין'));
+ assert.match(he, /<button[^>]*class="theme-toggle"[^>]*aria-label="מעבר לעיצוב כהה"/);
  assert.ok(he.includes(`href="${base}/he/${path}"`));
  assert.ok(en.includes(`href="${base}/he/${path}"`));
  assert.ok(he.includes(`href="${base}/${path}"`));
