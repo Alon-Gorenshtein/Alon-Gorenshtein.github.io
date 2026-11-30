@@ -19,5 +19,12 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "Alon Gorenshtein, MD — Physician-Scientist & AI Engineer", description: "Clinical AI safety, neurology, and neurotechnology research.", images: [`${SITE_URL}/og.png`] },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><LiveMotion />{children}</body></html>;
+  return <html lang="en" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: `(() => {
+    let theme;
+    try { theme = localStorage.getItem("alon-theme"); } catch {}
+    if (theme !== "light" && theme !== "dark") {
+      theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    document.documentElement.dataset.theme = theme;
+  })();` }} /></head><body><LiveMotion />{children}</body></html>;
 }

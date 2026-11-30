@@ -1,10 +1,12 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
 const REVEAL_SELECTOR = "[data-motion-reveal]";
 
 export default function LiveMotion() {
+  const pathname = usePathname();
   useEffect(() => {
     const root = document.documentElement;
     const motionQuery = typeof window.matchMedia === "function"
@@ -17,6 +19,7 @@ export default function LiveMotion() {
     const canAnimate = typeof window.requestAnimationFrame === "function";
     const revealSelector = [
       REVEAL_SELECTOR,
+      ".affiliation-card",
       ".research-page > article > section",
       ".research-page .research-guide-grid > .research-guide",
       ".research-page .bibliography-entry",
@@ -141,7 +144,7 @@ export default function LiveMotion() {
       root.classList.remove("motion-ready");
       hero?.classList.remove("is-pointer-active");
     };
-  }, []);
+  }, [pathname]);
 
   return null;
 }

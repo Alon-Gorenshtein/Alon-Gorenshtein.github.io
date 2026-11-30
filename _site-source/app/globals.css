@@ -1161,3 +1161,55 @@ body { overflow-x:clip; }
  .he-site .editorial-contact-bottom { align-items:start; }
  .he-site .site-nav { margin-right:0; }
 }
+
+.signal-hero-main,.signal-hero-aside,.hero-light span,.portrait-frame::before{animation:none}
+@keyframes settle-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rule-in{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.signal-hero-bottom{position:relative;border-top-color:transparent}
+.signal-hero-bottom::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:currentColor;opacity:.22;transform-origin:left}
+@media(prefers-reduced-motion:no-preference){
+.signal-hero-main h1{animation:settle-in 520ms cubic-bezier(.19,1,.22,1) both}
+.signal-hero-aside{animation:settle-in 560ms 70ms cubic-bezier(.19,1,.22,1) both}
+.signal-hero-bottom::before{animation:rule-in 650ms 120ms cubic-bezier(.19,1,.22,1) both}
+.editorial-project-figure{transition:transform 260ms ease-out}
+@media(hover:hover) and (pointer:fine){.editorial-project:hover .editorial-project-figure{transform:translateY(-3px)}}
+}
+.affiliation-circuit path,.affiliation-circuit circle{animation:none}
+:where(a,button):focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Keep the illustrated figures and institutional logo panels on their own dark surfaces. */
+:root[data-theme=light] {
+  color-scheme:light;
+  --paper:#f6f9f7;
+  --ink:#142f35;
+  --muted:#476463;
+  --cobalt:#146960;
+  --line:#bdcfca;
+}
+:root[data-theme=dark]{color-scheme:dark}
+[data-theme=light] :is(.site-header,.site-header .mobile-navigation,.signal-hero,.editorial-contact){
+  background:var(--paper);color:var(--ink);border-color:var(--line)
+}
+[data-theme=light] :is(.affiliations,.editorial-research){background:#e6eeeb;color:var(--ink)}
+[data-theme=light] :is(.site-header .theme-toggle,.site-header .language-link,.site-header .mobile-menu-toggle,.signal-hero .signal-link,.signal-portrait figcaption span:first-child,.hero-index span:first-child,.hero-index a,.affiliations-head h2,.affiliation-history h3,.affiliation-endnote b){color:var(--ink)}
+[data-theme=light] :is(.site-header a:hover,.site-header .wordmark-dot,.site-header .nav-contact span,.signal-hero .signal-link:hover,.signal-hero .signal-overline,.signal-hero h1 span,.affiliations-head .section-index,.affiliations-head h2 em,.editorial-research .section-index,.editorial-research h2 em,.editorial-contact .section-index,.editorial-contact h2 em,.research-index-arrow,.affiliation-endnote-signal){color:var(--cobalt)}
+[data-theme=light] :is(.signal-hero h1 small,.signal-hero .signal-portrait figcaption,.hero-index,.affiliation-coordinate,.affiliation-history-index,.affiliation-history p,.affiliation-endnote>span:first-child,.research-index-number,.research-index p,.editorial-research .editorial-section-head p:last-child,.editorial-contact-bottom p,.editorial-social){color:var(--muted)}
+[data-theme=light] :is(.site-header .theme-toggle-track,.hero-index,.affiliation-history,.affiliation-endnote,.editorial-contact-bottom){border-color:var(--line)}
+[data-theme=light] .signal-hero .signal-link{border-color:var(--cobalt)}
+[data-theme=light] .affiliation-card,[data-theme=light] .affiliation-history-logos a{background-color:#11353b}
+[data-theme=light] .affiliation-card:hover,[data-theme=light] .affiliation-history-logos a:hover{background-color:#19454a}
+[data-theme=light] .research-index a{background:#f6faf8;border-color:var(--line);color:var(--ink)}
+[data-theme=light] .research-index a:hover{background:#fff;border-color:var(--cobalt)}
+[data-theme=light] .hero-light span{border-color:#076e6524;box-shadow:0 0 60px #168e7f14}
+.theme-toggle{min-width:44px;min-height:44px;justify-content:center}
+
+@keyframes section-arrive {
+  from { opacity: .55; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.motion-ready :is(.editorial-section-head, .editorial-project, .affiliation-card).is-visible {
+    animation: section-arrive 360ms cubic-bezier(.2,.8,.2,1);
+  }
+}

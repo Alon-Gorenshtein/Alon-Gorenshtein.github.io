@@ -8,20 +8,38 @@ export default function ThemeToggle({ language = "en" }: { language?: "en" | "he
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
-    const stored = window.localStorage.getItem(STORAGE_KEY);
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const nextDark = stored ? stored === "dark" : prefersDark;
-    setDark(nextDark);
-    document.documentElement.dataset.theme = nextDark ? "dark" : "light";
+    const system = window.matchMedia("(prefers-color-scheme: dark)");
+    function syncPreference() {
+      let saved: string | null = null;
+      try {
+        saved = localStorage.getItem(STORAGE_KEY);
+      } catch {
+        // The theme control also works when browser storage is unavailable.
+        saved = document.documentElement.dataset.sessionTheme ?? null;
+      }
+      const nextDark = saved === "dark" || (saved !== "light" && system.matches);
+      document.documentElement.dataset.theme = nextDark ? "dark" : "light";
+      setDark(nextDark);
+    }
+    syncPreference();
+    system.addEventListener("change", syncPreference);
+    window.addEventListener("storage", syncPreference);
+    return () => {
+      system.removeEventListener("change", syncPreference);
+      window.removeEventListener("storage", syncPreference);
+    };
   }, []);
 
   function toggleTheme() {
-    setDark((current) => {
-      const nextDark = !current;
-      document.documentElement.dataset.theme = nextDark ? "dark" : "light";
-      window.localStorage.setItem(STORAGE_KEY, nextDark ? "dark" : "light");
-      return nextDark;
-    });
+    const nextDark = document.documentElement.dataset.theme !== "dark";
+    const choice = nextDark ? "dark" : "light";
+    document.documentElement.dataset.theme = choice;
+    setDark(nextDark);
+    try {
+      localStorage.setItem(STORAGE_KEY, choice);
+    } catch {
+      document.documentElement.dataset.sessionTheme = choice;
+    }
   }
 
   return (
