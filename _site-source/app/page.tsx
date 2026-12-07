@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { SITE_URL, PERSON_ID, person, jsonLd } from "./lib/identity";
-import { researchPages } from "./lib/research";
 import { projectDetails } from "./lib/project-details";
 import SiteHeader from "./components/SiteHeader";
 import ResearchGlyph from "./components/ResearchGlyph";
@@ -8,20 +7,20 @@ import ProjectFigure from "./components/ProjectFigure";
 
 const focusAreas = [
   {
-    title: "Clinical decisions",
-    text: "In our randomized EMG trial, AI assistance did not significantly improve report quality. How can we tell when a suggestion helps the physician reading the study?",
+    title: "Clinical AI safety",
+    text: "In our randomized trial of 200 patients, giving physicians an AI draft did not significantly improve the quality of their final electromyography reports.",
     href: "/research/clinical-ai-safety/",
     figure: "ai-safety",
   },
   {
-    title: "Awareness after brain injury",
-    text: "A patient follows a command in the morning and gives no response that afternoon. What can repeated exams and EEG tell us about that change?",
+    title: "Disorders of consciousness",
+    text: "After acute brain injury, some patients followed a command on one exam and did not follow it on the next. I study those fluctuations and what EEG can add to the bedside exam.",
     href: "/research/neurocritical-care/",
     figure: "neurocritical-care",
   },
   {
-    title: "Whose word is it?",
-    text: "A brain–computer interface can use a language model to finish a word. How much of that word did the person select, and when should the system ask them to confirm it?",
+    title: "Brain–computer interfaces",
+    text: "We used spelling data from people with ALS to test how much weight to give a language model’s prediction of the next letter. I want the person spelling to have the final say on the word.",
     href: "/research/brain-computer-interfaces/",
     figure: "bci",
   },
@@ -56,10 +55,10 @@ export default function Home() {
           <div className="signal-hero-main">
             <p className="signal-overline">PHYSICIAN-SCIENTIST &amp; AI ENGINEER <span>·</span> BOSTON</p>
             <h1>Alon<br /><span>Gorenshtein</span><small>, MD</small></h1>
-            <div className="signal-hero-bottom"><p>I study when AI can reduce uncertainty in neurology and when it gives us false confidence.</p><a href="#research" className="signal-link">Explore the research <span>↘</span></a></div>
+            <div className="signal-hero-bottom"><p>I study how to make medical AI safer when clinicians have to act on incomplete evidence.</p><a href="#research" className="signal-link">Explore the research <span>↘</span></a></div>
           </div>
           <div className="signal-hero-aside"><figure className="signal-portrait"><div className="portrait-frame"><img src="/alon-portrait.png" alt="Alon Gorenshtein" /></div><figcaption><span>Alon Gorenshtein, MD</span><span>Harvard Medical School · BIDMC</span></figcaption></figure></div>
-          <div className="hero-index"><span>RESEARCH AREAS</span><span>CLINICAL AI</span><span>NEUROLOGY</span><span>NEUROTECHNOLOGY</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
+          <div className="hero-index"><span>RESEARCH AREAS</span><span>CLINICAL AI SAFETY</span><span>NEUROCRITICAL CARE</span><span>BRAIN–COMPUTER INTERFACES</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
         </div>
       </section>
 
@@ -86,7 +85,27 @@ export default function Home() {
         <div className="editorial-about-copy"><p className="editorial-lead">I’m Alon Gorenshtein (אלון גורנשטיין), a physician-scientist and AI engineer. I remember a family asking what their loved one could still understand after a severe brain injury. He couldn’t speak or move on command.</p><p>A bedside exam can leave that question open. I study what repeated exams and brain recordings can tell us about awareness, and how to test an AI system before trusting its interpretation.</p><div className="identity-links"><a className="signal-link" href="https://bridgegenai.org/">Discover BRIDGE GenAI Lab ↗</a><a className="signal-link" href="https://connects.catalyst.harvard.edu/Profiles/display/Person/227389">Harvard profile ↗</a><a className="signal-link" href="/he/" lang="he" dir="rtl">האתר בעברית ←</a></div></div>
       </section>
 
-      <section className="editorial-research" id="research"><div className="section-shell"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Research focus</p><h2>Uncertainty<br /><em>in neurology.</em></h2><p>I ask what would make me change my mind. If an EEG analysis detects a response, does it also find one when nobody gave a command? If a language model suggests a word, can the person using the interface reject it?</p></div><div className="research-index" data-motion-reveal>{focusAreas.map((area, index)=><a href={area.href} key={area.title}><div className="research-art"><ResearchGlyph kind={area.figure} /></div><span className="research-index-number">0{index+1} / RESEARCH AREA</span><div><h3>{area.title}</h3><p>{area.text}</p></div><span className="research-index-arrow" aria-hidden="true">↗</span></a>)}</div><div className="editorial-guides">{researchPages.map(page=><a href={`/research/${page.slug}/`} key={page.slug}>{page.title} ↗</a>)}</div></div></section>
+      <section className="editorial-research" id="research" aria-labelledby="research-title">
+        <div className="section-shell">
+          <div className="editorial-section-head" data-motion-reveal>
+            <h2 id="research-title">Clinical uncertainty and AI safety</h2>
+            <p>A patient may understand a question and have no reliable way to answer. That gap drew me to disorders of consciousness and to the safety of medical AI. I study how much evidence we need before acting on a model’s recommendation or treating a word it suggests as someone’s own.</p>
+          </div>
+          <div className="research-index" data-motion-reveal>
+            {focusAreas.map(area => (
+              <a href={area.href} key={area.href}>
+                <div className="research-art"><ResearchGlyph kind={area.figure} /></div>
+                <div className="research-card-copy">
+                  <h3>{area.title}</h3>
+                  <p>{area.text}</p>
+                </div>
+                <span className="research-index-arrow" aria-hidden="true">→</span>
+              </a>
+            ))}
+          </div>
+          <div className="editorial-guides"><a href="/research/clinical-neurophysiology/">Related work in clinical neurophysiology →</a></div>
+        </div>
+      </section>
 
       <section className="editorial-projects section-shell" id="projects"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Research projects</p><h2>Clinical and<br /><em>research tools.</em></h2><p>I build tools because clinicians need better evidence. Testing them often changes my question. After building a system to find papers, I wanted to know whether it would still offer an answer if the only supporting paper was missing.</p></div><div className="editorial-project-list">{projectDetails.map((project,index)=><a href={`/projects/${project.slug}/`} className="editorial-project" key={project.slug} data-motion-reveal><span className="project-number">0{index+1}</span><div className="editorial-project-figure"><ProjectFigure kind={project.slug} compact /></div><div className="editorial-project-title"><h3>{project.shortName}</h3><span>Research project</span><p>{project.summary}</p></div><span className="editorial-arrow" aria-hidden="true">↗</span></a>)}</div><a className="signal-link" href="/projects/">All projects and public code ↗</a></section>
 

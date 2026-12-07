@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_URL, PERSON_ID, person, jsonLd } from "../lib/identity";
-import { hebrewProjects, hebrewResearch } from "../lib/hebrew";
+import { hebrewProjects } from "../lib/hebrew";
 import SiteHeader from "../components/SiteHeader";
 import ResearchGlyph from "../components/ResearchGlyph";
 import ProjectFigure from "../components/ProjectFigure";
@@ -13,10 +13,25 @@ export const metadata: Metadata = {
   openGraph: { title: "אלון גורנשטיין | רפואה ובינה מלאכותית", description: "מחקר על אי־ודאות בנוירולוגיה ועל השימוש בבינה מלאכותית בהחלטות רפואיות ובתקשורת באמצעות ממשקי מוח–מחשב.", url, type: "website", images: [`${SITE_URL}/og.png`] },
 };
 
-const focus = [
-  { area: hebrewResearch[0], figure: "ai-safety", number: "01" },
-  { area: hebrewResearch[3], figure: "neurocritical-care", number: "02" },
-  { area: hebrewResearch[2], figure: "bci", number: "03" },
+const focusAreas = [
+  {
+    title: "בטיחות בינה מלאכותית ברפואה",
+    text: "בניסוי אקראי שכלל 200 מטופלים, טיוטה שהכינה מערכת בינה מלאכותית לא שיפרה באופן מובהק את איכות דוחות ה־EMG שעליהם חתמו הרופאים.",
+    href: "/he/research/clinical-ai-safety/",
+    figure: "ai-safety",
+  },
+  {
+    title: "הפרעות הכרה",
+    text: "אחרי פגיעה מוחית חריפה, חלק מהמטופלים ביצעו הוראה בבדיקה אחת ולא ביצעו אותה בבדיקה הבאה. אני חוקר את התנודות האלה ואת מה שרישום EEG יכול להוסיף לבדיקה ליד המיטה.",
+    href: "/he/research/neurocritical-care/",
+    figure: "neurocritical-care",
+  },
+  {
+    title: "ממשקי מוח–מחשב",
+    text: "ניתחנו נתוני איות של אנשים עם ALS כדי לבדוק איזה משקל לתת לתחזית של מודל שפה לגבי האות הבאה. המטרה שלי היא שהאדם שמאיית יוכל לקבוע איזו מילה תישלח בשמו.",
+    href: "/he/research/brain-computer-interfaces/",
+    figure: "bci",
+  },
 ];
 
 export default function HebrewHome() {
@@ -31,10 +46,10 @@ export default function HebrewHome() {
           <div className="signal-hero-main">
             <p className="signal-overline">רופא־חוקר ומהנדס בינה מלאכותית <span>·</span> בוסטון</p>
             <h1>אלון<br /><span>גורנשטיין</span><small>, MD</small></h1>
-            <div className="signal-hero-bottom"><p>אני חוקר מתי בינה מלאכותית יכולה לצמצם אי־ודאות בנוירולוגיה ומתי היא מעוררת ביטחון מופרז.</p><a href="#research" className="signal-link">לעיון במחקר <span>↙</span></a></div>
+            <div className="signal-hero-bottom"><p>אני חוקר איך להפוך את השימוש בבינה מלאכותית לבטוח יותר כשרופאים צריכים לפעול על סמך מידע חלקי.</p><a href="#research" className="signal-link">לעיון במחקר <span>↙</span></a></div>
           </div>
           <div className="signal-hero-aside"><figure className="signal-portrait"><div className="portrait-frame"><img src="/alon-portrait.png" alt="דיוקנו של ד״ר אלון גורנשטיין" /></div><figcaption><span>אלון גורנשטיין, MD</span><span dir="ltr">Harvard Medical School · BIDMC</span></figcaption></figure></div>
-          <div className="hero-index"><span>תחומי מחקר</span><span>בינה מלאכותית קלינית</span><span>נוירולוגיה</span><span>נוירוטכנולוגיה</span><a href="#about">גלילה להמשך ↓</a></div>
+          <div className="hero-index"><span>תחומי מחקר</span><span>בטיחות בינה מלאכותית ברפואה</span><span>טיפול נמרץ נוירולוגי</span><span>ממשקי מוח–מחשב</span><a href="#about">גלילה להמשך ↓</a></div>
         </div>
       </section>
 
@@ -61,7 +76,27 @@ export default function HebrewHome() {
         <div className="editorial-about-copy"><p className="editorial-lead">אני אלון גורנשטיין, רופא־חוקר ומהנדס בינה מלאכותית. אני זוכר משפחה ששאלה מה יקירם עדיין מסוגל להבין אחרי פגיעת מוח קשה. הוא לא היה מסוגל לדבר או לזוז לפי בקשה.</p><p>לפעמים השאלה הזאת נשארת פתוחה גם אחרי הבדיקה. אני חוקר מה אפשר ללמוד על מודעות מבדיקות חוזרות ומרישום הפעילות המוחית, ואיך לבדוק עד כמה אפשר לסמוך על הפירוש שמציעה מערכת בינה מלאכותית.</p><div className="identity-links"><a className="signal-link" href="https://bridgegenai.org/">הכירו את מעבדת BRIDGE GenAI ↗</a><a className="signal-link" href="https://connects.catalyst.harvard.edu/Profiles/display/Person/227389">הפרופיל ב־Harvard ↗</a><a className="signal-link" href="/" lang="en" dir="ltr">English website ←</a></div></div>
       </section>
 
-      <section className="editorial-research" id="research"><div className="section-shell"><div className="editorial-section-head" data-motion-reveal><p className="section-index">מוקדי מחקר</p><h2>אי־ודאות<br/><em>בנוירולוגיה.</em></h2><p>אני שואל איזו תצפית תשנה את המסקנה שלי. אם ניתוח EEG מזהה תגובה, האם הוא מזהה אותה גם כשאיש לא נתן פקודה? ואם מודל שפה מציע מילה, האם מי שמשתמש בממשק יכול לדחות אותה?</p></div><div className="research-index" data-motion-reveal>{focus.map(({ area, figure, number })=><a href={`/he/research/${area.slug}/`} key={area.slug}><div className="research-art"><ResearchGlyph kind={figure} language="he"/></div><span className="research-index-number">{number} / תחום מחקר</span><div><h3>{area.title}</h3><p>{area.summary}</p></div><span className="research-index-arrow" aria-hidden="true">↗</span></a>)}</div><div className="editorial-guides">{hebrewResearch.map(page=><a href={`/he/research/${page.slug}/`} key={page.slug}>{page.title} ↗</a>)}</div></div></section>
+      <section className="editorial-research" id="research" aria-labelledby="research-title">
+        <div className="section-shell">
+          <div className="editorial-section-head" data-motion-reveal>
+            <h2 id="research-title">אי־ודאות קלינית ובטיחות בינה מלאכותית</h2>
+            <p>אדם עשוי להבין שאלה גם כשאין לו דרך אמינה לענות עליה. הפער הזה משך אותי לחקר הפרעות הכרה ולשאלת הבטיחות של בינה מלאכותית ברפואה. אני בודק על אילו ראיות אפשר להסתמך לפני שפועלים לפי המלצה של מודל או מייחסים לאדם מילה שהמודל הציע.</p>
+          </div>
+          <div className="research-index" data-motion-reveal>
+            {focusAreas.map(area => (
+              <a href={area.href} key={area.href}>
+                <div className="research-art"><ResearchGlyph kind={area.figure} language="he" /></div>
+                <div className="research-card-copy">
+                  <h3>{area.title}</h3>
+                  <p>{area.text}</p>
+                </div>
+                <span className="research-index-arrow" aria-hidden="true">←</span>
+              </a>
+            ))}
+          </div>
+          <div className="editorial-guides"><a href="/he/research/clinical-neurophysiology/">מחקר נוסף בנוירופיזיולוגיה קלינית ←</a></div>
+        </div>
+      </section>
 
       <section className="editorial-projects section-shell" id="projects"><div className="editorial-section-head" data-motion-reveal><p className="section-index">פרויקטים מחקריים</p><h2>כלים לרפואה<br/><em>ולמחקר.</em></h2><p>אחרי שפיתחנו מערכת לאיתור מאמרים רפואיים, רציתי לדעת מה יקרה אם נוציא ממאגר החיפוש את המאמר היחיד שתומך בתשובה. האם המערכת בכל זאת תענה?</p></div><div className="editorial-project-list">{hebrewProjects.map((project,index)=><a href={`/he/projects/${project.slug}/`} className="editorial-project" key={project.slug} data-motion-reveal><span className="project-number">0{index+1}</span><div className="editorial-project-figure"><ProjectFigure kind={project.slug} compact language="he"/></div><div className="editorial-project-title"><h3 dir="ltr">{project.name}</h3><span>פרויקט מחקר</span><p>{project.summary}</p></div><span className="editorial-arrow" aria-hidden="true">↗</span></a>)}</div><a className="signal-link" href="/he/projects/">לכל הפרויקטים וקוד המחקר ↗</a></section>
 

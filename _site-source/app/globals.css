@@ -788,11 +788,12 @@ body { overflow-x:clip; }
 .research-art .glyph-line,.research-art .glyph-trace { fill:none; stroke:#a9e7d8; stroke-width:1.5; }
 .research-art .glyph-shape { fill:rgba(140,213,197,.07); stroke:#a9e7d8; stroke-width:1.5; }
 .research-art .glyph-dot { fill:#b8f1e3; }
-.research-index-number { margin:24px 25px 16px; color:#badbd2; font-size:.72rem; }
+.editorial-research .editorial-section-head h2 { margin:0; font-size:clamp(2.8rem,5vw,4.8rem); line-height:1.04; text-wrap:balance; }
+.research-card-copy { margin-block:24px; flex:1; }
 .research-index a > div:not(.research-art) { padding:0 25px; }
 .research-index h3 { font-size:clamp(1.7rem,2.5vw,2.4rem); }
 .research-index p { font-size:.93rem; }
-.research-index-arrow { margin:24px 25px 0; color:#a9e7d8; }
+.research-index-arrow { margin:0 25px; color:#a9e7d8; }
 @media (prefers-reduced-motion:no-preference) {
  .portrait-frame::before { animation:portrait-orbit 9s ease-in-out infinite alternate; }
  .research-art .glyph-trace,.research-art .glyph-line { stroke-dasharray:500; animation:blueprint-trace 7s ease-in-out infinite alternate; }

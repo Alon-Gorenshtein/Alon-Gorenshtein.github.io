@@ -14,8 +14,8 @@ test('English and Hebrew homepages connect the same identity and language versio
   }
   assert.match(en, /signal-portrait/);
   assert.doesNotMatch(en, /RESEARCH EXPLORER/);
-  assert.match(en, /reduce uncertainty in neurology/);
-  assert.match(he, /לצמצם אי־ודאות בנוירולוגיה/);
+  assert.match(en, /Clinical uncertainty and AI safety/);
+  assert.match(he, /אי־ודאות קלינית ובטיחות בינה מלאכותית/);
   for (const slug of ['clinical-ai-safety', 'neurocritical-care', 'brain-computer-interfaces']) {
     assert.ok(en.includes(`href="/research/${slug}/"`));
     assert.ok(he.includes(`href="/he/research/${slug}/"`));

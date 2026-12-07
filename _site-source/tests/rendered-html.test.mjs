@@ -22,9 +22,9 @@ test("server-renders the Alon Gorenshtein research site", async () => {
   const html = await response.text();
   assert.match(html, /<title>Alon Gorenshtein, MD/);
   assert.match(html, /Physician-scientist.*AI engineer/i);
-  assert.match(html, /Clinical decisions/);
-  assert.match(html, /Awareness after brain injury/);
-  assert.match(html, /Whose word is it/);
+  assert.match(html, /Clinical AI safety/);
+  assert.match(html, /Disorders of consciousness/);
+  assert.match(html, /Brain–computer interfaces/);
   assert.match(html, /what repeated exams and brain recordings can tell us/);
   assert.match(html, /signal-hero/);
   assert.match(html, /alon-portrait\.png/);
