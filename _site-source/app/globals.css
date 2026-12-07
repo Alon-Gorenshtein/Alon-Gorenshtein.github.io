@@ -1217,3 +1217,11 @@ body { overflow-x:clip; }
     animation: section-arrive 360ms cubic-bezier(.2,.8,.2,1);
   }
 }
+
+.research-readings { margin-block: 2.5rem; }
+.readings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.6rem 2.5rem; }
+.readings-grid article { border-block-start: 1px solid var(--line); padding-block-start: 1rem; }
+.readings-grid h3 { margin: 0; color: var(--ink); font: 400 1.5rem/1.2 var(--serif); }
+.readings-grid p { margin-block: .75rem; line-height: 1.55; }
+.readings-grid ul { padding-inline-start: 1.2rem; }
+.readings-grid a { color: var(--cobalt); text-decoration: underline; text-underline-offset: .15em; }

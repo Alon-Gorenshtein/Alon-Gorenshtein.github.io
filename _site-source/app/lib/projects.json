@@ -25,5 +25,32 @@
     "repo": "https://github.com/GoldenholzLab/LitBench",
     "status": "Preprint",
     "context": "The linked medRxiv preprint tests identifying source papers, retrieving supporting passages, combining evidence, and abstaining when evidence is absent. The work is a research benchmark."
+  },
+  {
+    "slug": "decoder-calibration",
+    "name": "P300 spelling across cohorts",
+    "description": "We tested how accurately a P300 speller’s calibration score predicted later spelling accuracy in each cohort.",
+    "doi": "10.1088/1741-2552/aeb62c",
+    "repo": "https://github.com/Alon-Gorenshtein/P300-speller-performance-in-amyotrophic-lateral-sclerosis-In-BigP3BCI-",
+    "status": "Journal publication",
+    "context": "The analysis holds out each cohort in turn to test how well the prediction travels to a new setting."
+  },
+  {
+    "slug": "eeg-negative-controls",
+    "name": "EEG without study commands",
+    "description": "We ran published command-following analyses on EEG recorded without study commands.",
+    "doi": "10.64898/2026.11.03.26367200",
+    "repo": "https://github.com/Alon-Gorenshtein/False-Positive-Calls-Covert-Command-Following-EEG",
+    "status": "Preprint",
+    "context": "The negative controls estimate how often background activity meets a method’s criteria for a response."
+  },
+  {
+    "slug": "unassessable-verbal-exam",
+    "name": "When part of the bedside exam is missing",
+    "description": "An intubated patient cannot complete the verbal part of the Glasgow Coma Scale. We tested how different ways of recording that missing result affect calculated illness severity.",
+    "doi": "10.1177/08850666261508745",
+    "repo": "https://github.com/Alon-Gorenshtein/The_unexaminable_brain",
+    "status": "Journal publication",
+    "context": "The analysis compares scoring rules on the same ICU stays and examines which patients disappear when incomplete exams are excluded."
   }
 ]
