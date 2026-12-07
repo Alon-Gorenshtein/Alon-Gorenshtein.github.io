@@ -14,6 +14,10 @@ test('English and Hebrew homepages connect the same identity and language versio
   }
   assert.match(en, /signal-portrait/);
   assert.doesNotMatch(en, /RESEARCH EXPLORER/);
-  assert.match(en, /How to meaningfully evaluate AI in clinical medicine/);
-  assert.match(en, /10\.1038\/s41591-026-04350-5/);
+  assert.match(en, /Clinical uncertainty and AI safety/);
+  assert.match(he, /אי־ודאות קלינית ובטיחות בינה מלאכותית/);
+  for (const slug of ['clinical-ai-safety', 'neurocritical-care', 'brain-computer-interfaces']) {
+    assert.ok(en.includes(`href="/research/${slug}/"`));
+    assert.ok(he.includes(`href="/he/research/${slug}/"`));
+  }
 });

@@ -1,5 +1,161 @@
 [
   {
+    "slug": "neuro-symbolic-ai",
+    "title": "Neuro-symbolic LLM integration in clinical medicine: a systematic review and taxonomy",
+    "doi": "10.1038/s41746-026-03364-0",
+    "year": 2026,
+    "date": "2026-12-01",
+    "journal": "npj Digital Medicine",
+    "status": "Journal publication",
+    "authors": [
+      {
+        "given": "Alon",
+        "family": "Gorenshtein"
+      },
+      {
+        "given": "Mahmud",
+        "family": "Omar"
+      },
+      {
+        "given": "Yiftach",
+        "family": "Barash"
+      },
+      {
+        "given": "Girish N.",
+        "family": "Nadkarni"
+      },
+      {
+        "given": "Eyal",
+        "family": "Klang"
+      }
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "articleNumber": "",
+    "code": "",
+    "research": "/research/clinical-ai-safety/"
+  },
+  {
+    "slug": "unassessable-verbal-exam",
+    "title": "Handling of the Non-Assessable Verbal Glasgow Coma Scale and Computed Illness Severity in Critically Ill Adults with Acute Brain Injury: A Retrospective Analysis",
+    "doi": "10.1177/08850666261508745",
+    "year": 2026,
+    "date": "2026-11-14",
+    "journal": "Journal of Intensive Care Medicine",
+    "status": "Journal publication",
+    "authors": [
+      {
+        "given": "Alon",
+        "family": "Gorenshtein"
+      },
+      {
+        "given": "Yosef",
+        "family": "Adiniaev"
+      },
+      {
+        "given": "Mahmud",
+        "family": "Omar"
+      },
+      {
+        "given": "Yiftach",
+        "family": "Barash"
+      },
+      {
+        "given": "Eyal",
+        "family": "Klang"
+      },
+      {
+        "given": "Oved",
+        "family": "Daniel"
+      }
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "articleNumber": "",
+    "code": "https://github.com/Alon-Gorenshtein/The_unexaminable_brain",
+    "research": "/research/neurocritical-care/"
+  },
+  {
+    "slug": "decoder-calibration",
+    "title": "The calibration-to-accuracy mapping in P300 spellers does not transport across cohorts and was not restored by tested alignment or local recalibration",
+    "doi": "10.1088/1741-2552/aeb62c",
+    "year": 2026,
+    "date": "2026-11-06",
+    "journal": "Journal of Neural Engineering",
+    "status": "Journal publication",
+    "authors": [
+      {
+        "given": "Alon",
+        "family": "Gorenshtein"
+      },
+      {
+        "given": "Yosef",
+        "family": "Adiniaev"
+      },
+      {
+        "given": "Tom",
+        "family": "Liba"
+      },
+      {
+        "given": "Yiftach",
+        "family": "Barash"
+      },
+      {
+        "given": "Eyal",
+        "family": "Klang"
+      },
+      {
+        "given": "Oved",
+        "family": "Daniel"
+      }
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "articleNumber": "",
+    "code": "https://github.com/Alon-Gorenshtein/P300-speller-performance-in-amyotrophic-lateral-sclerosis-In-BigP3BCI-",
+    "research": "/research/brain-computer-interfaces/"
+  },
+  {
+    "slug": "eeg-negative-controls",
+    "title": "False-Positive Calls of Reimplemented Published Analyses for Covert Command-Following on Electroencephalograms Recorded Without Study Commands",
+    "doi": "10.64898/2026.11.03.26367200",
+    "year": 2026,
+    "date": "2026-11-04",
+    "journal": "medRxiv",
+    "status": "Preprint",
+    "authors": [
+      {
+        "given": "Alon",
+        "family": "Gorenshtein"
+      },
+      {
+        "given": "Yosef",
+        "family": "Adiniaev"
+      },
+      {
+        "given": "Yiftach",
+        "family": "Barash"
+      },
+      {
+        "given": "Eyal",
+        "family": "Klang"
+      },
+      {
+        "given": "Oved",
+        "family": "Daniel"
+      }
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "articleNumber": "",
+    "code": "https://github.com/Alon-Gorenshtein/False-Positive-Calls-Covert-Command-Following-EEG",
+    "research": "/research/neurocritical-care/"
+  },
+  {
     "slug": "small-language-models",
     "title": "Small language models in clinical medicine: a systematic review of performance, safety, and deployment feasibility",
     "doi": "10.1093/jamia/ocag164",
@@ -84,6 +240,112 @@
     "articleNumber": "",
     "code": "https://github.com/GoldenholzLab/LitBench",
     "research": ""
+  },
+  {
+    "slug": "bci-control",
+    "title": "AI agents at the brain-computer interface: separating inference from control",
+    "doi": "10.64898/2026.09.13.26362955",
+    "year": 2026,
+    "date": "2026-09-17",
+    "journal": "medRxiv",
+    "status": "Preprint",
+    "authors": [
+      {
+        "given": "Alon",
+        "family": "Gorenshtein"
+      },
+      {
+        "given": "Mahmud",
+        "family": "Omar"
+      },
+      {
+        "given": "Eric",
+        "family": "Jia"
+      },
+      {
+        "given": "Yosef",
+        "family": "Adiniaev"
+      },
+      {
+        "given": "Oved",
+        "family": "Daniel"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Kruskal"
+      },
+      {
+        "given": "Muneeb",
+        "family": "Ahmed"
+      },
+      {
+        "given": "Olga",
+        "family": "Brook"
+      },
+      {
+        "given": "Eyal",
+        "family": "Klang"
+      },
+      {
+        "given": "Yiftach",
+        "family": "Barash"
+      }
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "articleNumber": "",
+    "code": "",
+    "research": "/research/brain-computer-interfaces/"
+  },
+  {
+    "slug": "reference-quality",
+    "title": "Reference quality of OpenEvidence across five medical specialties",
+    "doi": "10.1038/s44401-026-00142-8",
+    "year": 2026,
+    "date": "2026-09-02",
+    "journal": "npj Health Systems",
+    "status": "Journal publication",
+    "authors": [
+      {
+        "given": "Tamir",
+        "family": "Lotan"
+      },
+      {
+        "given": "Mahmud",
+        "family": "Omar"
+      },
+      {
+        "given": "Yiftach",
+        "family": "Barash"
+      },
+      {
+        "given": "Jonathan B",
+        "family": "Kruskal"
+      },
+      {
+        "given": "Muneeb",
+        "family": "Ahmed"
+      },
+      {
+        "given": "Olga R",
+        "family": "Brook"
+      },
+      {
+        "given": "Eyal",
+        "family": "Klang"
+      },
+      {
+        "given": "Alon",
+        "family": "Gorenshtein"
+      }
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "articleNumber": "",
+    "code": "",
+    "research": "/research/clinical-ai-safety/"
   },
   {
     "slug": "prospective-emergency-department-ai",

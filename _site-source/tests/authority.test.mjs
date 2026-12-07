@@ -29,7 +29,8 @@ test('citation exports contain every verified record, correct author spelling an
   assert.equal((ris.match(/^TY  - /gm)||[]).length,data.length);
   for(const p of data){ assert.ok(bib.includes(p.doi)); assert.ok(ris.includes(p.doi)); assert.ok(p.authors.some(a=>a.given==='Alon'&&a.family==='Gorenshtein')); }
   assert.ok(!bib.includes('Gorenstein'));
-  assert.equal((bib.match(/^@unpublished/gm)||[]).length,2);
+  assert.equal((bib.match(/^@unpublished/gm)||[]).length, data.filter(p => p.status === 'Preprint').length);
+  assert.ok(bib.includes('@unpublished{bci-control,') && bib.includes('@unpublished{eeg-negative-controls,'));
 });
 test('homepage and sitemap expose both hubs while preserving Google and Bing ownership files', async () => {
   const html=await readFile(new URL('../github-pages/index.html',import.meta.url),'utf8');

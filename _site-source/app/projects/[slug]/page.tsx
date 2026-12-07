@@ -33,7 +33,7 @@ export default async function ProjectPage({ params }: Props) {
         <section><h2>Authors and contributions</h2><p>{p.role}</p></section>
         <section><h2>Research context</h2><p>{p.limitation}</p></section>
         <section id="project-sources"><h2>Publications and resources</h2><ul className="research-paper-list">{p.links.map(link => <li key={link.url}><a href={link.url}>{link.label} ↗</a></li>)}</ul></section>
-        <p className="research-updated">Research summary updated October 27, 2026.</p>
+        <p className="research-updated">Research summary updated December 7, 2026.</p>
       </article><aside className="research-related"><h2>Explore other projects</h2>{projectDetails.filter(item => item.slug !== p.slug).map(item => <a key={item.slug} href={`/projects/${item.slug}/`}>{item.shortName} →</a>)}</aside>
     </main><footer className="research-page-footer"><a href="/">Alon Gorenshtein, MD</a><a href="/#contact">Contact and collaboration</a></footer></>;
 }

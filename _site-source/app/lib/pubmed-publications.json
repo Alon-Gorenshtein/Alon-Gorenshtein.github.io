@@ -1,5 +1,53 @@
 [
   {
+    "pmid": "43113967",
+    "title": "Commercial Artificial Intelligence for Intracranial Aneurysm Detection on CT Angiography: A Systematic Review.",
+    "journal": "Journal of imaging informatics in medicine",
+    "year": "2026",
+    "doi": "10.1007/s10278-026-02550-6",
+    "authors": "Srour Amir, Omar Mahmud, Barash Yiftach, Litmanovich Diana, Srour-Asmar Mayse, Gorenshtein Alon, Klang Eyal"
+  },
+  {
+    "pmid": "43060282",
+    "title": "False-Positive Calls of Reimplemented Published Analyses for Covert Command-Following on Electroencephalograms Recorded Without Study Commands.",
+    "journal": "medRxiv : the preprint server for health sciences",
+    "year": "2026",
+    "doi": "10.64898/2026.11.03.26367200",
+    "authors": "Gorenshtein Alon, Adiniaev Yosef, Barash Yiftach, Klang Eyal, Daniel Oved"
+  },
+  {
+    "pmid": "43056665",
+    "title": "Large Language Models in Clinical Neurology: A Scoping Review.",
+    "journal": "Neurology. Clinical practice",
+    "year": "2027",
+    "doi": "10.1212/CPJ.0000000000200687",
+    "authors": "Gorenshtein Alon, Shihada Kamel, Omar Mahmud, Barash Yiftach, Nadkarni Girish N, Klang Eyal"
+  },
+  {
+    "pmid": "43051336",
+    "title": "Standalone commercial artificial intelligence software for pulmonary nodule detection on chest radiographs: a systematic review.",
+    "journal": "Journal of the American College of Radiology : JACR",
+    "year": "2026",
+    "doi": "10.1016/j.jacr.2026.11.010",
+    "authors": "Srour Amir, Omar Mahmud, Barash Yiftach, Litmanovich Diana, Srour Mayse, Klang Eyal, Gorenshtein Alon"
+  },
+  {
+    "pmid": "43034186",
+    "title": "Personas shift clinical action thresholds in large language models.",
+    "journal": "npj health systems",
+    "year": "2026",
+    "doi": "10.1038/s44401-026-00121-z",
+    "authors": "Klang Eyal, Gorenshtein Alon, Omar Mahmud, Barash Yiftach, Nadkarni Girish N"
+  },
+  {
+    "pmid": "43033039",
+    "title": "Handling of the Non-Assessable Verbal Glasgow Coma Scale and Computed Illness Severity in Critically Ill Adults with Acute Brain Injury: A Retrospective Analysis.",
+    "journal": "Journal of intensive care medicine",
+    "year": "2026",
+    "doi": "10.1177/08850666261508745",
+    "authors": "Gorenshtein Alon, Adiniaev Yosef, Omar Mahmud, Barash Yiftach, Klang Eyal, Daniel Oved"
+  },
+  {
     "pmid": "42993732",
     "title": "Context is all you need: A causal framework for governing bias in clinical AI.",
     "journal": "PLOS digital health",
