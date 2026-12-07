@@ -8,19 +8,22 @@ import ProjectFigure from "./components/ProjectFigure";
 
 const focusAreas = [
   {
-    title: "AI misalignment",
-    text: "Studying the gap between what an AI system optimizes and what people actually need: context, judgment, empathy, and responsibility.",
-    href: "https://doi.org/10.1038/s41591-026-04350-5",
+    title: "Clinical decisions",
+    text: "In our randomized EMG trial, AI assistance did not significantly improve report quality. How can we tell when a suggestion helps the physician reading the study?",
+    href: "/research/clinical-ai-safety/",
+    figure: "ai-safety",
   },
   {
-    title: "Generative AI in BCI",
-    text: "Language models and neural interfaces for communication, control, and restoring agency in neurological disease.",
-    href: "https://pubmed.ncbi.nlm.nih.gov/42202831/",
+    title: "Awareness after brain injury",
+    text: "A patient follows a command in the morning and gives no response that afternoon. What can repeated exams and EEG tell us about that change?",
+    href: "/research/neurocritical-care/",
+    figure: "neurocritical-care",
   },
   {
-    title: "Neurocritical care & consciousness",
-    text: "Neurocritical care and disorders of consciousness, where clinical examination, recovery, and uncertainty meet at the bedside.",
-    href: "https://link.springer.com/article/10.1007/s12028-026-02624-x",
+    title: "Whose word is it?",
+    text: "A brain–computer interface can use a language model to finish a word. How much of that word did the person select, and when should the system ask them to confirm it?",
+    href: "/research/brain-computer-interfaces/",
+    figure: "bci",
   },
 ];
 
@@ -36,7 +39,7 @@ function HeroNeuroLayer() {
 export const metadata: Metadata = {
   title: "Alon Gorenshtein, MD — Physician-Scientist & AI Engineer",
   description:
-    "Alon Gorenshtein, MD, is a physician-scientist and AI researcher at BIDMC. Explore INSPIRE, LITERAS, clinical AI, neurology and research publications.",
+    "Alon Gorenshtein, MD, studies uncertainty in neurology, from clinical AI decisions to signs of awareness after brain injury and authorship in brain–computer interfaces.",
   alternates: { canonical: `${SITE_URL}/`, languages: { en: `${SITE_URL}/`, he: `${SITE_URL}/he/` } },
 };
 
@@ -53,7 +56,7 @@ export default function Home() {
           <div className="signal-hero-main">
             <p className="signal-overline">PHYSICIAN-SCIENTIST &amp; AI ENGINEER <span>·</span> BOSTON</p>
             <h1>Alon<br /><span>Gorenshtein</span><small>, MD</small></h1>
-            <div className="signal-hero-bottom"><p>Building and studying AI for the moments that matter in medicine.</p><a href="#research" className="signal-link">Explore the research <span>↘</span></a></div>
+            <div className="signal-hero-bottom"><p>I study when AI can reduce uncertainty in neurology and when it gives us false confidence.</p><a href="#research" className="signal-link">Explore the research <span>↘</span></a></div>
           </div>
           <div className="signal-hero-aside"><figure className="signal-portrait"><div className="portrait-frame"><img src="/alon-portrait.png" alt="Alon Gorenshtein" /></div><figcaption><span>Alon Gorenshtein, MD</span><span>Harvard Medical School · BIDMC</span></figcaption></figure></div>
           <div className="hero-index"><span>RESEARCH AREAS</span><span>CLINICAL AI</span><span>NEUROLOGY</span><span>NEUROTECHNOLOGY</span><a href="#about">SCROLL TO EXPLORE ↓</a></div>
@@ -74,18 +77,18 @@ export default function Home() {
             <a href="https://www.rambam.org.il/en/" className="affiliation-history-rambam"><span className="affiliation-rambam-lockup"><img src="/affiliations/rambam-mark.svg" alt=""/><span><b>RAMBAM</b><small>Health Care Campus</small></span></span><span><small>Clinical research</small></span><i aria-hidden="true">↗</i></a>
             <a className="affiliation-history-technion" href="https://www.technion.ac.il/en/"><img src="/affiliations/technion.png" alt="" /><span><b>Technion</b><small>Research collaboration</small></span><i aria-hidden="true">↗</i></a>
           </div></div>
-          <div className="affiliation-endnote"><span>ONE CONTINUOUS QUESTION</span><b>How can technology support better care?</b><span className="affiliation-endnote-signal" aria-hidden="true">···</span></div>
+          <div className="affiliation-endnote"><span>ONE CONTINUOUS QUESTION</span><b>What can we tell a family when a patient cannot answer?</b><span className="affiliation-endnote-signal" aria-hidden="true">···</span></div>
         </div>
       </section>
 
       <section className="editorial-about section-shell" id="about" data-motion-reveal>
-        <div><p className="section-index">About</p><h2>Medicine is<br /><em>human work.</em></h2></div>
-        <div className="editorial-about-copy"><p className="editorial-lead">I’m Alon Gorenshtein (אלון גורנשטיין), a physician-scientist and AI engineer working at the intersection of neurology, clinical research, and machine intelligence.</p><p>My work asks how AI systems can support clinical judgment, how to evaluate them, and how they behave in real-world settings.</p><div className="identity-links"><a className="signal-link" href="https://bridgegenai.org/">Discover BRIDGE GenAI Lab ↗</a><a className="signal-link" href="https://connects.catalyst.harvard.edu/Profiles/display/Person/227389">Harvard profile ↗</a><a className="signal-link" href="/he/" lang="he" dir="rtl">האתר בעברית ←</a></div></div>
+        <div><p className="section-index">About</p><h2>At the<br /><em>bedside.</em></h2></div>
+        <div className="editorial-about-copy"><p className="editorial-lead">I’m Alon Gorenshtein (אלון גורנשטיין), a physician-scientist and AI engineer. I remember a family asking what their loved one could still understand after a severe brain injury. He couldn’t speak or move on command.</p><p>A bedside exam can leave that question open. I study what repeated exams and brain recordings can tell us about awareness, and how to test an AI system before trusting its interpretation.</p><div className="identity-links"><a className="signal-link" href="https://bridgegenai.org/">Discover BRIDGE GenAI Lab ↗</a><a className="signal-link" href="https://connects.catalyst.harvard.edu/Profiles/display/Person/227389">Harvard profile ↗</a><a className="signal-link" href="/he/" lang="he" dir="rtl">האתר בעברית ←</a></div></div>
       </section>
 
-      <section className="editorial-research" id="research"><div className="section-shell"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Research focus</p><h2>From signals<br /><em>to decisions.</em></h2><p>Exploring how intelligent systems can extend human capability while remaining accountable to the people who use them.</p></div><div className="research-index" data-motion-reveal>{focusAreas.map((area, index)=><a href={area.href} key={area.title} target="_blank" rel="noreferrer"><div className="research-art"><ResearchGlyph kind={["ai-safety", "bci", "neurocritical-care"][index]} /></div><span className="research-index-number">0{index+1} / RESEARCH AREA</span><div><h3>{area.title}</h3><p>{area.text}</p></div><span className="research-index-arrow" aria-hidden="true">↗</span></a>)}</div><div className="editorial-guides">{researchPages.map(page=><a href={`/research/${page.slug}/`} key={page.slug}>{page.title} ↗</a>)}</div></div></section>
+      <section className="editorial-research" id="research"><div className="section-shell"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Research focus</p><h2>Uncertainty<br /><em>in neurology.</em></h2><p>The evidence I need depends on what I’m asking. A clinical decision can be checked against what happened in care. A patient’s awareness or intended words can be much harder to verify.</p></div><div className="research-index" data-motion-reveal>{focusAreas.map((area, index)=><a href={area.href} key={area.title}><div className="research-art"><ResearchGlyph kind={area.figure} /></div><span className="research-index-number">0{index+1} / RESEARCH AREA</span><div><h3>{area.title}</h3><p>{area.text}</p></div><span className="research-index-arrow" aria-hidden="true">↗</span></a>)}</div><div className="editorial-guides">{researchPages.map(page=><a href={`/research/${page.slug}/`} key={page.slug}>{page.title} ↗</a>)}</div></div></section>
 
-      <section className="editorial-projects section-shell" id="projects"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Research projects</p><h2>Ideas into<br /><em>practice.</em></h2><p>Tools and benchmarks built with collaborators to investigate clinical AI and neurological care.</p></div><div className="editorial-project-list">{projectDetails.map((project,index)=><a href={`/projects/${project.slug}/`} className="editorial-project" key={project.slug} data-motion-reveal><span className="project-number">0{index+1}</span><div className="editorial-project-figure"><ProjectFigure kind={project.slug} compact /></div><div className="editorial-project-title"><h3>{project.shortName}</h3><span>Research project</span><p>{project.summary}</p></div><span className="editorial-arrow" aria-hidden="true">↗</span></a>)}</div><a className="signal-link" href="/projects/">All projects and public code ↗</a></section>
+      <section className="editorial-projects section-shell" id="projects"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Research projects</p><h2>Clinical and<br /><em>research tools.</em></h2><p>We built INSPIRE to help physicians interpret nerve and muscle recordings. In epilepsy research, LitBench asks what happens when an AI searches the literature and the paper it needs is missing.</p></div><div className="editorial-project-list">{projectDetails.map((project,index)=><a href={`/projects/${project.slug}/`} className="editorial-project" key={project.slug} data-motion-reveal><span className="project-number">0{index+1}</span><div className="editorial-project-figure"><ProjectFigure kind={project.slug} compact /></div><div className="editorial-project-title"><h3>{project.shortName}</h3><span>Research project</span><p>{project.summary}</p></div><span className="editorial-arrow" aria-hidden="true">↗</span></a>)}</div><a className="signal-link" href="/projects/">All projects and public code ↗</a></section>
 
       <section className="editorial-publications section-shell" id="publications"><div className="editorial-section-head" data-motion-reveal><p className="section-index">Publications</p><h2>Research in<br /><em>the literature.</em></h2><p>More than 50 PubMed-indexed publications across clinical AI, neurology, epilepsy, and neurotechnology.</p></div><div className="editorial-publication-footer"><a className="signal-link" href="/publications/">Browse the full publication archive by topic ↗</a><a className="signal-link" href="https://scholar.google.com/citations?user=jwe8TyoAAAAJ">Google Scholar ↗</a></div></section>
 

@@ -944,6 +944,7 @@ body { overflow-x:clip; }
  .filter-chip::after { display:none; }
 }
 @media (max-width:760px) {
+ .research-page::before { inset-inline:0; }
  .project-story-nav { position:sticky; top:70px; flex-wrap:wrap; gap:4px 12px; padding:10px 6px; }
  .project-story-nav > span { width:100%; }
  .publication-controls { position:static; top:auto; backdrop-filter:none; }
@@ -1200,6 +1201,9 @@ body { overflow-x:clip; }
 [data-theme=light] .affiliation-card,[data-theme=light] .affiliation-history-logos a{background-color:#11353b}
 [data-theme=light] .affiliation-card:hover,[data-theme=light] .affiliation-history-logos a:hover{background-color:#19454a}
 [data-theme=light] .research-index a{background:#f6faf8;border-color:var(--line);color:var(--ink)}
+[data-theme=light] .editorial-guides { color:var(--cobalt); }
+[data-theme=light] .research-art :is(.glyph-line,.glyph-trace,.glyph-shape) { stroke:var(--cobalt); }
+[data-theme=light] .research-art :is(.glyph-label,.glyph-dot) { fill:var(--cobalt); }
 [data-theme=light] .research-index a:hover{background:#fff;border-color:var(--cobalt)}
 [data-theme=light] .hero-light span{border-color:#076e6524;box-shadow:0 0 60px #168e7f14}
 .theme-toggle{min-width:44px;min-height:44px;justify-content:center}

@@ -22,21 +22,22 @@ test("server-renders the Alon Gorenshtein research site", async () => {
   const html = await response.text();
   assert.match(html, /<title>Alon Gorenshtein, MD/);
   assert.match(html, /Physician-scientist.*AI engineer/i);
-  assert.match(html, /AI misalignment/);
-  assert.match(html, /Generative AI in BCI/);
-  assert.match(html, /Neurocritical care/);
-  assert.match(html, /The unsteady return of command-following/);
-  assert.match(html, /s12028-026-02624-x/);
+  assert.match(html, /Clinical decisions/);
+  assert.match(html, /Awareness after brain injury/);
+  assert.match(html, /Whose word is it/);
+  assert.match(html, /what repeated exams and brain recordings can tell us/);
   assert.match(html, /signal-hero/);
   assert.match(html, /alon-portrait\.png/);
   assert.match(html, /theme-toggle/);
   assert.match(html, /BRIDGE GenAI Lab/);
-  assert.match(html, /Selected publications/);
-  assert.match(html, /50\+ PubMed-indexed publications/);
+  assert.match(html, /Browse the full publication archive/);
+  assert.match(html, /More than 50 PubMed-indexed publications/);
   assert.match(html, /Le vent se lève/);
   assert.match(html, /og\.png/);
-  assert.doesNotMatch(html, /hero-figure\.png|<img[^>]+src="\/hero-figure\.png"|role="img"/);
-  assert.doesNotMatch(html, /NEURAL SIGNAL|CLINICAL CONTEXT|INTELLIGENT SYSTEMS|research-thread/);
+  const hero = html.match(/<section class="signal-hero"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(hero);
+  assert.doesNotMatch(hero, /hero-figure\.png|<img[^>]+src="\/hero-figure\.png"|role="img"/);
+  assert.doesNotMatch(hero, /NEURAL SIGNAL|CLINICAL CONTEXT|INTELLIGENT SYSTEMS|research-thread/);
   assert.doesNotMatch(html, /Asimov|triage|single-patient|second patient|shared resources|Task objectives|Assigned roles/i);
   assert.doesNotMatch(html, /Your site is taking shape|react-loading-skeleton|codex-preview|Download CV/);
 });
@@ -55,7 +56,7 @@ test("finished site source contracts preserve the Apple refinement", async () =>
   assert.doesNotMatch(layout, /Starter Project|_sites-preview|codex-preview/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
   assert.match(page, /<SiteHeader\s*\/>/);
-  assert.match(page, /<LiveMotion\s*\/>/);
+  assert.match(layout, /<LiveMotion\s*\/>/);
   assert.match(siteHeader, /window\.scrollY\s*>\s*12/);
   assert.match(
     siteHeader,

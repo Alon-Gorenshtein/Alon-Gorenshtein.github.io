@@ -8,15 +8,15 @@ import ProjectFigure from "../components/ProjectFigure";
 const url = `${SITE_URL}/he/`;
 export const metadata: Metadata = {
   title: "אלון גורנשטיין, MD | רפואה, נוירולוגיה ובינה מלאכותית",
-  description: "ד״ר אלון גורנשטיין הוא רופא־חוקר ומהנדס בינה מלאכותית. מחקריו עוסקים בבטיחות AI ברפואה, נוירולוגיה, נוירוטכנולוגיה וראיות רפואיות.",
+  description: "ד״ר אלון גורנשטיין הוא רופא־חוקר ומהנדס בינה מלאכותית. הוא חוקר אי־ודאות בהחלטות רפואיות, בהערכת מודעות לאחר פגיעה מוחית ובתקשורת באמצעות ממשקי מוח–מחשב.",
   alternates: { canonical: url, languages: { en: `${SITE_URL}/`, he: url } },
-  openGraph: { title: "אלון גורנשטיין | רפואה ובינה מלאכותית", description: "מחקר בנוירולוגיה, בינה מלאכותית רפואית וממשקי מוח–מחשב.", url, type: "website", images: [`${SITE_URL}/og.png`] },
+  openGraph: { title: "אלון גורנשטיין | רפואה ובינה מלאכותית", description: "מחקר על אי־ודאות בנוירולוגיה ועל השימוש בבינה מלאכותית בהחלטות רפואיות ובתקשורת באמצעות ממשקי מוח–מחשב.", url, type: "website", images: [`${SITE_URL}/og.png`] },
 };
 
 const focus = [
   { area: hebrewResearch[0], figure: "ai-safety", number: "01" },
-  { area: hebrewResearch[2], figure: "bci", number: "02" },
-  { area: hebrewResearch[3], figure: "neurocritical-care", number: "03" },
+  { area: hebrewResearch[3], figure: "neurocritical-care", number: "02" },
+  { area: hebrewResearch[2], figure: "bci", number: "03" },
 ];
 
 export default function HebrewHome() {
@@ -31,7 +31,7 @@ export default function HebrewHome() {
           <div className="signal-hero-main">
             <p className="signal-overline">רופא־חוקר ומהנדס בינה מלאכותית <span>·</span> בוסטון</p>
             <h1>אלון<br /><span>גורנשטיין</span><small>, MD</small></h1>
-            <div className="signal-hero-bottom"><p>מפתח וחוקר בינה מלאכותית עבור הרגעים החשובים ברפואה.</p><a href="#research" className="signal-link">לעיון במחקר <span>↙</span></a></div>
+            <div className="signal-hero-bottom"><p>אני חוקר מתי בינה מלאכותית יכולה לצמצם אי־ודאות בנוירולוגיה ומתי היא מעוררת ביטחון מופרז.</p><a href="#research" className="signal-link">לעיון במחקר <span>↙</span></a></div>
           </div>
           <div className="signal-hero-aside"><figure className="signal-portrait"><div className="portrait-frame"><img src="/alon-portrait.png" alt="דיוקנו של ד״ר אלון גורנשטיין" /></div><figcaption><span>אלון גורנשטיין, MD</span><span dir="ltr">Harvard Medical School · BIDMC</span></figcaption></figure></div>
           <div className="hero-index"><span>תחומי מחקר</span><span>בינה מלאכותית קלינית</span><span>נוירולוגיה</span><span>נוירוטכנולוגיה</span><a href="#about">גלילה להמשך ↓</a></div>
@@ -52,18 +52,18 @@ export default function HebrewHome() {
             <a href="https://www.rambam.org.il/"><img src="/affiliations/rambam.svg" alt=""/><span><b>רמב״ם</b><small>מחקר קליני</small></span><i aria-hidden="true">↗</i></a>
             <a className="affiliation-history-technion" href="https://www.technion.ac.il/en/"><img src="/affiliations/technion.png" alt=""/><span><b>הטכניון</b><small>שיתוף פעולה מחקרי</small></span><i aria-hidden="true">↗</i></a>
           </div></div>
-          <div className="affiliation-endnote"><span>שאלה אחת שממשיכה ללוות את העבודה</span><b>איך טכנולוגיה יכולה לתמוך בטיפול טוב יותר?</b><span className="affiliation-endnote-signal" aria-hidden="true">···</span></div>
+          <div className="affiliation-endnote"><span>שאלה אחת שממשיכה ללוות את העבודה</span><b>מה אפשר לומר למשפחה כשהמטופל לא יכול לענות?</b><span className="affiliation-endnote-signal" aria-hidden="true">···</span></div>
         </div>
       </section>
 
       <section className="editorial-about section-shell" id="about" data-motion-reveal>
-        <div><p className="section-index">אודות</p><h2>רפואה היא<br/><em>עשייה אנושית.</em></h2></div>
-        <div className="editorial-about-copy"><p className="editorial-lead">אני אלון גורנשטיין, רופא־חוקר ומהנדס בינה מלאכותית, הפועל בצומת שבין נוירולוגיה, מחקר קליני ולמידת מכונה.</p><p>אני חוקר כיצד מערכות בינה מלאכותית יכולות לתמוך בשיקול דעת קליני, כיצד להעריך אותן ואיך הן פועלות בתנאי אמת.</p><div className="identity-links"><a className="signal-link" href="https://bridgegenai.org/">הכירו את מעבדת BRIDGE GenAI ↗</a><a className="signal-link" href="https://connects.catalyst.harvard.edu/Profiles/display/Person/227389">הפרופיל ב־Harvard ↗</a><a className="signal-link" href="/" lang="en" dir="ltr">English website ←</a></div></div>
+        <div><p className="section-index">אודות</p><h2>ליד מיטת<br/><em>המטופל.</em></h2></div>
+        <div className="editorial-about-copy"><p className="editorial-lead">אני אלון גורנשטיין, רופא־חוקר ומהנדס בינה מלאכותית. אני זוכר משפחה ששאלה מה יקירם עדיין מסוגל להבין אחרי פגיעת מוח קשה. הוא לא היה מסוגל לדבר או לזוז לפי בקשה.</p><p>לפעמים השאלה הזאת נשארת פתוחה גם אחרי הבדיקה. אני חוקר מה אפשר ללמוד על מודעות מבדיקות חוזרות ומרישום הפעילות המוחית, ואיך לבדוק עד כמה אפשר לסמוך על הפירוש שמציעה מערכת בינה מלאכותית.</p><div className="identity-links"><a className="signal-link" href="https://bridgegenai.org/">הכירו את מעבדת BRIDGE GenAI ↗</a><a className="signal-link" href="https://connects.catalyst.harvard.edu/Profiles/display/Person/227389">הפרופיל ב־Harvard ↗</a><a className="signal-link" href="/" lang="en" dir="ltr">English website ←</a></div></div>
       </section>
 
-      <section className="editorial-research" id="research"><div className="section-shell"><div className="editorial-section-head" data-motion-reveal><p className="section-index">מוקדי מחקר</p><h2>מאותות<br/><em>להחלטות.</em></h2><p>בחינת הדרכים שבהן מערכות חכמות יכולות להרחיב יכולות אנושיות, תוך אחריות כלפי המטופלים והצוותים המשתמשים בהן.</p></div><div className="research-index" data-motion-reveal>{focus.map(({ area, figure, number })=><a href={`/he/research/${area.slug}/`} key={area.slug}><div className="research-art"><ResearchGlyph kind={figure} language="he"/></div><span className="research-index-number">{number} / תחום מחקר</span><div><h3>{area.title}</h3><p>{area.summary}</p></div><span className="research-index-arrow" aria-hidden="true">↗</span></a>)}</div><div className="editorial-guides">{hebrewResearch.map(page=><a href={`/he/research/${page.slug}/`} key={page.slug}>{page.title} ↗</a>)}</div></div></section>
+      <section className="editorial-research" id="research"><div className="section-shell"><div className="editorial-section-head" data-motion-reveal><p className="section-index">מוקדי מחקר</p><h2>אי־ודאות<br/><em>בנוירולוגיה.</em></h2><p>אפשר לבחון החלטה רפואית לאור מה שקרה בהמשך הטיפול. קשה יותר לברר מה אדם חווה לאחר פגיעה מוחית, או אם המילה שהושלמה על המסך היא זו שהתכוון אליה.</p></div><div className="research-index" data-motion-reveal>{focus.map(({ area, figure, number })=><a href={`/he/research/${area.slug}/`} key={area.slug}><div className="research-art"><ResearchGlyph kind={figure} language="he"/></div><span className="research-index-number">{number} / תחום מחקר</span><div><h3>{area.title}</h3><p>{area.summary}</p></div><span className="research-index-arrow" aria-hidden="true">↗</span></a>)}</div><div className="editorial-guides">{hebrewResearch.map(page=><a href={`/he/research/${page.slug}/`} key={page.slug}>{page.title} ↗</a>)}</div></div></section>
 
-      <section className="editorial-projects section-shell" id="projects"><div className="editorial-section-head" data-motion-reveal><p className="section-index">פרויקטים מחקריים</p><h2>מרעיון<br/><em>לעשייה.</em></h2><p>מערכות וכלי הערכה שנבנו בשיתוף עמיתים כדי לחקור בינה מלאכותית קלינית ונוירולוגיה.</p></div><div className="editorial-project-list">{hebrewProjects.map((project,index)=><a href={`/he/projects/${project.slug}/`} className="editorial-project" key={project.slug} data-motion-reveal><span className="project-number">0{index+1}</span><div className="editorial-project-figure"><ProjectFigure kind={project.slug} compact language="he"/></div><div className="editorial-project-title"><h3 dir="ltr">{project.name}</h3><span>פרויקט מחקר</span><p>{project.summary}</p></div><span className="editorial-arrow" aria-hidden="true">↗</span></a>)}</div><a className="signal-link" href="/he/projects/">לכל הפרויקטים וקוד המחקר ↗</a></section>
+      <section className="editorial-projects section-shell" id="projects"><div className="editorial-section-head" data-motion-reveal><p className="section-index">פרויקטים מחקריים</p><h2>כלים לרפואה<br/><em>ולמחקר.</em></h2><p>פיתחנו את INSPIRE כדי לסייע לרופאים לפענח בדיקות עצב ושריר. במחקר האפילפסיה אנחנו בודקים בעזרת LitBench מה קורה כשמערכת מחפשת תשובה בספרות והמאמר הנחוץ לה חסר.</p></div><div className="editorial-project-list">{hebrewProjects.map((project,index)=><a href={`/he/projects/${project.slug}/`} className="editorial-project" key={project.slug} data-motion-reveal><span className="project-number">0{index+1}</span><div className="editorial-project-figure"><ProjectFigure kind={project.slug} compact language="he"/></div><div className="editorial-project-title"><h3 dir="ltr">{project.name}</h3><span>פרויקט מחקר</span><p>{project.summary}</p></div><span className="editorial-arrow" aria-hidden="true">↗</span></a>)}</div><a className="signal-link" href="/he/projects/">לכל הפרויקטים וקוד המחקר ↗</a></section>
 
       <section className="editorial-publications section-shell" id="publications"><div className="editorial-section-head" data-motion-reveal><p className="section-index">פרסומים</p><h2>מחקר<br/><em>בספרות המדעית.</em></h2><p>יותר מ־50 פרסומים המאונדקסים ב־PubMed בתחומי בינה מלאכותית קלינית, נוירולוגיה, אפילפסיה ונוירוטכנולוגיה.</p></div><div className="editorial-publication-footer"><a className="signal-link" href="/he/publications/">לארכיון הפרסומים ולחיפוש לפי תחום ↗</a><a className="signal-link" href="https://scholar.google.com/citations?user=jwe8TyoAAAAJ" lang="en" dir="ltr">Google Scholar ↗</a></div></section>
 

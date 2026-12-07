@@ -40,7 +40,7 @@ export default async function ResearchPage({ params }: Props) {
         <section id="findings"><h2>Methods and findings</h2>{page.findings.map(text => <p key={text}>{text}</p>)}</section>
         <section><h2>Authorship</h2><p>{page.role}</p></section>
         <section id="sources"><h2>Publications and sources</h2><ul className="research-paper-list">{page.papers.map(p => <li key={p.doi}><a href={`https://doi.org/${p.doi}`}>{p.title}</a><p>{p.authors.join(", ")}. <em>{p.journal}</em> ({p.year}).</p><span className="research-doi">DOI: {p.doi}</span></li>)}</ul>{page.extraLink && <p><a href={page.extraLink.url}>{page.extraLink.label} ↗</a></p>}</section>
-        <p className="research-updated">Research summary updated October 26, 2026.</p>
+        <p className="research-updated">Research summary updated December 7, 2026.</p>
       </article>
       <aside className="research-related"><h2>Explore related research</h2>{researchPages.filter(p => p.slug !== page.slug).map(p => <a key={p.slug} href={`/research/${p.slug}/`}>{p.title} →</a>)}</aside>
       <p><a href="/publications/">Publications and citations</a> · <a href="/projects/">Research software</a> · <a href="https://github.com/Alon-Gorenshtein">GitHub</a> · <a href="https://orcid.org/0009-0000-7542-8608">ORCID</a> · <a href="https://scholar.google.com/citations?user=jwe8TyoAAAAJ">Google Scholar</a></p>

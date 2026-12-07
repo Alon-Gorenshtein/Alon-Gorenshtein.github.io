@@ -1,6 +1,6 @@
 export const SITE_URL = "https://alon-gorenshtein.github.io";
 export const PERSON_ID = `${SITE_URL}/#person`;
-export const biography = "Alon Gorenshtein, MD, is a physician-scientist and AI engineer affiliated with Beth Israel Deaconess Medical Center and Harvard Medical School. He is Head of AI Engineering at BRIDGE GenAI Lab and a postdoctoral fellow in the BIDMC Epilepsy + Data Science Lab. His research spans clinical AI safety and evaluation, neurophysiology, brain–computer interfaces, and neurocritical care.";
+export const biography = "Alon Gorenshtein, MD, is a physician-scientist and AI engineer affiliated with Beth Israel Deaconess Medical Center and Harvard Medical School. He is Head of AI Engineering at BRIDGE GenAI Lab and a postdoctoral fellow in the BIDMC Epilepsy + Data Science Lab. He studies how AI can reduce uncertainty in neurology and how to recognize when a model’s confidence exceeds the evidence.";
 export const person = {
   "@type": "Person", "@id": PERSON_ID,
   name: "Alon Gorenshtein", alternateName: "אלון גורנשטיין", givenName: "Alon", familyName: "Gorenshtein", honorificSuffix: "MD",
